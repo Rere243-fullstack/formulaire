@@ -2,6 +2,7 @@ form {
   max-width: 400px;
   margin: 20px auto;
   font-family: Arial, sans-serif;
+  background-color: rgb(239, 243, 242);
 }
 
 fieldset {
@@ -35,4 +36,11 @@ button {
   border: none;
   border-radius: 5px;
   cursor: pointer; /* Curseur main [11] */
+}
+
+/* Nouvelles règles si la fenêtre fait au plus 786px de large */
+@media screen and (max-width: 768px) {
+    label{
+      color: tomato;
+    }
 }
